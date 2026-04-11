@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osaka & Taoyuan Happy Family Trip 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Sarabun', sans-serif;
+    background: #0a0f1e;
+    color: #fff;
+    min-height: 100vh;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #1a2e5e 0%, #9b2335 50%, #c9a84c 100%);
+    padding: 48px 24px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '✈';
+    position: absolute;
+    font-size: 200px;
+    opacity: 0.06;
+    top: -30px;
+    right: -20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 5vw, 36px);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .hero p {
+    font-size: 14px;
+    opacity: 0.8;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .badges {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    backdrop-filter: blur(4px);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 32px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #111827;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+  }
+
+  .card-header {
+    padding: 20px 20px 14px;
+    position: relative;
+  }
+  .day-badge {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 6px;
+  }
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .card-date {
+    font-size: 12px;
+    opacity: 0.5;
+    line-height: 1.5;
+  }
+  .card-emoji {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 32px;
+    opacity: 0.6;
+  }
+
+  .card-divider {
+    height: 1px;
+    background: #1f2937;
+    margin: 0 20px;
+  }
+
+  .card-links {
+    display: flex;
+    gap: 10px;
+    padding: 14px 20px 18px;
+  }
+
+  .btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-family: 'Sarabun', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-th {
+    background: #1a2e5e;
+    color: #c9a84c;
+    border: 1px solid #2a3f7a;
+  }
+  .btn-th:hover { background: #2a3f7a; }
+  .btn-en {
+    background: #1f2937;
+    color: #9ca3af;
+    border: 1px solid #374151;
+  }
+  .btn-en:hover { background: #374151; color: #fff; }
+
+  .color-bar {
+    height: 4px;
+    width: 100%;
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 12px;
+    opacity: 0.3;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="day-badge" style="color:#c9a84c;margin-bottom:10px;font-size:12px;">STARLUX AIRLINES · JX742 · JX820 · JX821 · JX745</div>
+  <h1>🌸 Osaka & Taoyuan Family Trip</h1>
+  <p>April 12 – 18, 2026 · Daddy · Mommy · Pingping</p>
+  <div class="badges">
+    <span class="badge">👨 Daddy</span>
+    <span class="badge">👩 Mommy</span>
+    <span class="badge">🌸 Pingping</span>
+    <span class="badge">✈️ Starlux</span>
+    <span class="badge">🎮 USJ</span>
+    <span class="badge">🦌 Nara</span>
+    <span class="badge">🏯 Kyoto</span>
+    <span class="badge">🛕 Longshan</span>
+  </div>
+</div>
+
+<div class="grid" id="cards"></div>
+
+<footer>
+  OSAKA & TAOYUAN 2026 · Daddy · Mommy · Pingping · Family Trip
+</footer>
+
+<script>
+const BASE = 'https://kmantec.github.io/trip-2026/osaka/';
+
+const days = [
+  {
+    day: 'Day 1', date: 'April 12',
+    title: 'Bangkok → Taipei Taoyuan',
+    sub: 'Starlux JX742 · Hyatt Regency · Gloria Outlets',
+    emoji: '✈️',
+    color: '#9b2335',
+    th: 'day1_osaka_trip.pdf',
+    en: 'day1_osaka_trip_EN.pdf',
+  },
+  {
+    day: 'Day 2', date: 'April 13',
+    title: 'Taipei → Osaka + Aquarium',
+    sub: 'Starlux JX820 · KIX · Kaiyukan Aquarium 🐋',
+    emoji: '🐋',
+    color: '#1a4a8a',
+    th: 'day2_osaka_TH.pdf',
+    en: 'day2_osaka_EN.pdf',
+  },
+  {
+    day: 'Day 3', date: 'April 14',
+    title: 'Universal Studios Japan',
+    sub: 'Express Pass 5 · Mario Kart 12:30 PM · Sylvanian Umeda',
+    emoji: '🎮',
+    color: '#6d1e3e',
+    th: 'day3_usj_TH.pdf',
+    en: 'day3_usj_EN.pdf',
+  },
+  {
+    day: 'Day 4', date: 'April 15',
+    title: 'Osaka or Kyoto Day Trip',
+    sub: 'Plan A: Castle · Cup Noodles | Plan B: Kinkakuji',
+    emoji: '🏯',
+    color: '#1a6e34',
+    th: 'day4_osaka_TH.pdf',
+    en: 'day4_osaka_EN.pdf',
+  },
+  {
+    day: 'Day 5', date: 'April 16',
+    title: 'Nara — Deer & Temples',
+    sub: 'Nara Park · Todaiji · Nigatsudo · Kasuga Taisha 🦌',
+    emoji: '🦌',
+    color: '#2e6b3e',
+    th: 'day5_nara_TH.pdf',
+    en: 'day5_nara_EN.pdf',
+  },
+  {
+    day: 'Day 6–7', date: 'April 17–18',
+    title: 'Osaka → Taipei → Bangkok',
+    sub: 'JX821 · Caesar Park Banqiao · Mega City · Longshan · Home! 🏠',
+    emoji: '🛕',
+    color: '#9b2335',
+    th: 'day67_taiwan_TH.pdf',
+    en: 'day67_taiwan_EN.pdf',
+  },
+];
+
+const container = document.getElementById('cards');
+
+days.forEach(d => {
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `
+    <div class="color-bar" style="background:${d.color}"></div>
+    <div class="card-header">
+      <div class="day-badge" style="color:${d.color}">${d.day}</div>
+      <div class="card-title">${d.title}</div>
+      <div class="card-date">${d.date} · ${d.sub}</div>
+      <div class="card-emoji">${d.emoji}</div>
+    </div>
+    <div class="card-divider"></div>
+    <div class="card-links">
+      <a class="btn btn-th" href="${BASE}${d.th}" target="_blank">
+        🇹🇭 Thai Version
+      </a>
+      <a class="btn btn-en" href="${BASE}${d.en}" target="_blank">
+        🇬🇧 English Version
+      </a>
+    </div>
+  `;
+  container.appendChild(card);
+});
+</script>
+</body>
+</html>
