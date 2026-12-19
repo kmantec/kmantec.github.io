@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="th">
-<head>
+<html lang="th" data-language="th">
+<head><script>(function(){var q=new URLSearchParams(location.search).get('lang');var lang=q==='en'?'en':'th';if(q!=='th'&&q!=='en'){try{lang=localStorage.getItem('mzh-trip-lang')==='en'?'en':'th'}catch(e){}}document.documentElement.dataset.language=lang;document.documentElement.lang=lang;try{localStorage.setItem('mzh-trip-lang',lang)}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Macau · Zhuhai · Hong Kong Family Trip 2026</title>
@@ -178,33 +178,75 @@
   .back-link { color:#c9d6eb; text-decoration:underline; text-underline-offset:3px; }
   @media(max-width:400px){ .hero{padding:36px 16px 28px} .grid{padding:24px 16px} }
   @media(prefers-reduced-motion:reduce){.card,.btn{transition:none}}
-.cover-link{display:block}.cover-link[hidden]{display:none}.cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.ready .card-title{padding-right:0}.ready .card-header{padding:20px}.photo-credit{padding:0 20px 16px;font-size:11px;color:#9ca3af}.photo-credit a{color:#bcd2ec}.grid{align-items:start}.card .btn{min-height:44px;text-align:center}.card-date{line-height:1.5}.day-badge{font-size:12px}</style>
+.cover-link{display:block}.cover-link[hidden]{display:none}.cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.ready .card-title{padding-right:0}.ready .card-header{padding:20px}.photo-credit{padding:0 20px 16px;font-size:11px;color:#9ca3af}.photo-credit a{color:#bcd2ec}.grid{align-items:start}.card .btn{min-height:44px;text-align:center}.card-date{line-height:1.5}.day-badge{font-size:12px}
+html[data-language=th] .en,html[data-language=en] .th{display:none!important}
+.hero .languages{display:flex;justify-content:center;gap:8px;margin-top:20px}
+.languages a{padding:8px 14px;border:1px solid #ffffff80;color:white;border-radius:9px;text-decoration:none;font-size:14px}
+.languages a[aria-current=true]{background:#f4d8a6;color:#162030;font-weight:700;border-color:#f4d8a6}
+.section-title{font-size:21px;font-weight:700;max-width:1100px;margin:28px auto 0;padding:0 24px}
+.grid{padding-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.day-grid{grid-template-columns:minmax(0,1fr)}
+.day-grid .ready{max-width:660px;width:100%;margin:auto}
+.hotel-grid{padding-bottom:16px}
+.hotel-card{display:flex;flex-direction:column;min-height:100%;border-top:3px solid var(--accent);padding:19px;gap:10px;line-height:1.55}
+.hotel-city{font-size:13px;color:var(--accent);font-weight:600}
+.hotel-card h3{font-size:20px;line-height:1.25}
+.hotel-card .dates{color:#e8c68b;font-size:15px;font-weight:600}
+.hotel-card .chinese{font-size:16px;color:#d8e2f0}
+.hotel-card .addr{font-size:14px;color:#cbd5e1;overflow-wrap:anywhere}
+.hotel-card .addr[lang=zh-Hans],.hotel-card .addr[lang=zh-Hant]{font-size:16px;color:#e7e1cf}
+.hotel-card .phone{color:#e8eef7;font-size:15px;text-decoration:none}
+.hotel-card .actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.hotel-card .actions button,.hotel-card .actions a{font:600 13px Sarabun,sans-serif;cursor:pointer;background:#1b2f48;color:#fff;border:1px solid #3b5474;border-radius:7px;padding:7px 10px;text-decoration:none}
+.hotel-card .time{font-size:13px;color:#c9d6e4}
+.hotel-card .source{color:#a9bdd5;font-size:12px;text-decoration:underline}
+.hotel-card .copy-address{display:block;margin:6px 0 2px;background:#21314a;color:#f6d39b;border:1px solid #40536d;border-radius:7px;padding:6px 10px;cursor:pointer;font:600 13px Sarabun,sans-serif}
+#copy-status{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#f4d8a6;color:#152334;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;z-index:5;font-size:14px}#copy-status.show{opacity:1}
+@media(max-width:650px){.section-title{padding:0 16px}.grid{padding-inline:16px}.hotel-card{padding:16px}.hero{padding:32px 16px 24px}}
+</style>
 </head>
 <body>
-<header class="hero">
-  <h1>Macau · Zhuhai · Hong Kong</h1>
-  <p>December 2026 · Family Trip</p>
-</header>
-<main>
-  <p class="intro">แผนเที่ยวและเวลาเดินทางรายวัน</p>
-  <section class="grid" aria-label="Destinations" id="cards">
-    <article class="card ready">
-  <div class="color-bar" style="background:#d5ab67"></div>
-  <a href="day1/" class="cover-link" aria-label="Day 1 – Bangkok to Macau"><img class="cover" src="https://newsroom.hyatt.com/file.php/183902/Andaz%2BFacade.jpg?thumbnail=modal" alt="Andaz Macau hotel entrance" loading="lazy" onerror="this.closest('.cover-link').hidden=true"></a>
-  <div class="card-header"><div class="day-badge">DAY 1 · 20 DEC</div><h2 class="card-title">Bangkok → Macau</h2><p class="card-date">Air Macau NX935 · Andaz Macau · Galaxy Promenade · Lady Dior House</p></div>
-  <div class="card-divider"></div><div class="card-links"><a class="btn btn-th" href="day1/">เปิดแผน Day 1 →</a></div>
-  <p class="photo-credit">Photo: <a href="https://newsroom.hyatt.com/news-releases?item=124416" target="_blank" rel="noopener noreferrer">Hyatt</a></p>
-</article>
-    <article class="card">
-      <div class="color-bar" style="background:#71aa91"></div>
-      <div class="card-header"><h2 class="card-title">Zhuhai</h2><p class="card-date">จูไห่ · 珠海</p><span class="card-emoji" aria-hidden="true">🌊</span></div>
-    </article>
-    <article class="card">
-      <div class="color-bar" style="background:#b191d1"></div>
-      <div class="card-header"><h2 class="card-title">Hong Kong</h2><p class="card-date">ฮ่องกง · 香港</p><span class="card-emoji" aria-hidden="true">🏙️</span></div>
-    </article>
-  </section>
-</main>
-<footer>FAMILY TRIP 2026 · <a class="back-link" href="../osaka/">Osaka &amp; Taoyuan</a></footer>
-</body>
-</html>
+<header class="hero"><h1>Macau · Zhuhai · Hong Kong</h1><p>20–27 December 2026 · Family Trip</p>
+<nav class="languages" aria-label="Language"><a href="?lang=th" data-choice="th">🇹🇭 ไทย</a><a href="?lang=en" data-choice="en">🇬🇧 English</a></nav></header><main>
+<h2 class="section-title"><span class="th" lang="th">แผนเที่ยวรายวัน</span><span class="en" lang="en">Daily itinerary</span></h2>
+<section class="grid day-grid" aria-label="Daily itinerary" id="cards">
+<article class="card ready">
+<div class="color-bar" style="background:#d5ab67"></div>
+<a href="day1/" class="cover-link" aria-label="Day 1 – Bangkok to Macau"><img class="cover" src="https://newsroom.hyatt.com/file.php/183902/Andaz%2BFacade.jpg?thumbnail=modal" alt="Andaz Macau hotel entrance" loading="lazy" onerror="this.closest('.cover-link').hidden=true"></a>
+<div class="card-header"><div class="day-badge">DAY 1 · 20 DEC</div><h2 class="card-title">Bangkok → Macau</h2><p class="card-date">Air Macau NX935 · Andaz Macau · Galaxy Promenade · Lady Dior House</p></div>
+<div class="card-divider"></div><div class="card-links"><a class="btn btn-th" href="day1/?lang=th">🇹🇭 Thai Version</a><a class="btn btn-en" href="day1/?lang=en">🇬🇧 English Version</a></div>
+<p class="photo-credit">Photo: <a href="https://newsroom.hyatt.com/news-releases?item=124416" target="_blank" rel="noopener noreferrer">Hyatt</a></p>
+</article></section>
+<h2 id="hotels" class="section-title"><span class="th" lang="th">โรงแรมและที่อยู่สำหรับ ตม.</span><span class="en" lang="en">Hotels & immigration addresses</span></h2>
+<section class="grid hotel-grid" aria-label="Hotels"><article class="card hotel-card" style="--accent:#d5ab67">
+<div class="hotel-city">Macau · 澳門</div><h3>Andaz Macau</h3><div class="chinese" lang="zh-Hant">澳門安達仕酒店</div><div class="dates">20–22 Dec 2026 · <span class="th" lang="th">2 คืน</span><span class="en" lang="en">2 nights</span></div>
+
+<div><div class="addr" id="hotel-en-0" lang="en">Andaz Macau, Galaxy Macau™, Cotai, Macau SAR</div><button class="copy-address" type="button" data-copy="hotel-en-0"><span class="th" lang="th">คัดลอกที่อยู่</span><span class="en" lang="en">Copy address</span></button></div>
+<div><div class="addr" id="hotel-cn-0" lang="zh-Hant">澳門安達仕酒店 · 澳門路氹填海區，蓮花海濱大馬路東面及望德聖母灣大馬路南面</div><button class="copy-address" type="button" data-copy="hotel-cn-0"><span class="th" lang="th">คัดลอกภาษาจีน</span><span class="en" lang="en">Copy Chinese</span></button></div>
+<a class="phone" href="tel:+85388861234">☎ +853 8886 1234</a>
+<div class="actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Andaz%20Macau%20Macau" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">แผนที่</span><span class="en" lang="en">Map</span> ↗</a><a href="https://www.hyatt.com/andaz/en-US/macaz-andaz-macau" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ข้อมูลโรงแรม</span><span class="en" lang="en">Hotel info</span> ↗</a></div>
+<a class="source" href="https://www.dst.gov.mo/en/public-services/licensed-entities.html?comType=1" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ที่อยู่ทางการ</span><span class="en" lang="en">Official address</span> ↗</a></article>
+<article class="card hotel-card" style="--accent:#71aa91">
+<div class="hotel-city">Zhuhai · 珠海</div><h3>Chimelong Penguin Hotel</h3><div class="chinese" lang="zh-Hans">长隆企鹅酒店</div><div class="dates">22–24 Dec 2026 · <span class="th" lang="th">2 คืน</span><span class="en" lang="en">2 nights</span></div>
+
+<div><div class="addr" id="hotel-en-1" lang="en">Chimelong Penguin Hotel, Fuxiang Bay, Hengqin New District, Zhuhai City, Guangdong 519031, China</div><button class="copy-address" type="button" data-copy="hotel-en-1"><span class="th" lang="th">คัดลอกที่อยู่</span><span class="en" lang="en">Copy address</span></button></div>
+<div><div class="addr" id="hotel-cn-1" lang="zh-Hans">长隆企鹅酒店 · 中国广东省珠海市横琴新区富祥湾（519031）</div><button class="copy-address" type="button" data-copy="hotel-cn-1"><span class="th" lang="th">คัดลอกภาษาจีน</span><span class="en" lang="en">Copy Chinese</span></button></div>
+<a class="phone" href="tel:+867562993366">☎ +86 756 299 3366</a>
+<div class="actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chimelong%20Penguin%20Hotel%20Zhuhai" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">แผนที่</span><span class="en" lang="en">Map</span> ↗</a><a href="https://cdn.chimelong.com/upload/92bf9d5f9f9adb50/243d7fdb45ee996e.pdf#page=37" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ข้อมูลโรงแรม</span><span class="en" lang="en">Hotel info</span> ↗</a></div>
+<a class="source" href="https://bk.chimelong.com/group/contact/?from=group" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ที่อยู่ทางการ</span><span class="en" lang="en">Official address</span> ↗</a></article>
+<article class="card hotel-card" style="--accent:#b191d1">
+<div class="hotel-city">Hong Kong · 香港</div><h3>Hotel Alexandra</h3><div class="chinese" lang="zh-Hant">歷山酒店</div><div class="dates">24–27 Dec 2026 · <span class="th" lang="th">3 คืน</span><span class="en" lang="en">3 nights</span></div>
+<div class="time"><span class="th" lang="th">เช็กอินหลัง 15:00 · เช็กเอาต์ก่อน 12:00</span><span class="en" lang="en">Check-in after 15:00 · Check-out before 12:00</span></div>
+<div><div class="addr" id="hotel-en-2" lang="en">Hotel Alexandra, 32 City Garden Road, North Point, Eastern District, Hong Kong</div><button class="copy-address" type="button" data-copy="hotel-en-2"><span class="th" lang="th">คัดลอกที่อยู่</span><span class="en" lang="en">Copy address</span></button></div>
+<div><div class="addr" id="hotel-cn-2" lang="zh-Hant">歷山酒店 · 香港北角城市花園道32號</div><button class="copy-address" type="button" data-copy="hotel-cn-2"><span class="th" lang="th">คัดลอกภาษาจีน</span><span class="en" lang="en">Copy Chinese</span></button></div>
+<a class="phone" href="tel:+85238932888">☎ +852 3893 2888</a>
+<div class="actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Alexandra%20Hong%20Kong" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">แผนที่</span><span class="en" lang="en">Map</span> ↗</a><a href="https://www.hotelalexandrahk.com/hotelalexandra/en/contact-us/" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ข้อมูลโรงแรม</span><span class="en" lang="en">Hotel info</span> ↗</a></div>
+<a class="source" href="https://www.hotelalexandrahk.com/hotelalexandra/tc/" target="_blank" rel="noopener noreferrer"><span class="th" lang="th">ที่อยู่ทางการ</span><span class="en" lang="en">Official address</span> ↗</a></article></section>
+</main><footer>FAMILY TRIP 2026 · <a class="back-link" href="../osaka/">Osaka &amp; Taoyuan</a></footer>
+<div id="copy-status" role="status" aria-live="polite"></div>
+<script>
+const activeLang=document.documentElement.lang;
+document.querySelectorAll('[data-choice]').forEach(a=>a.setAttribute('aria-current',String(a.dataset.choice===activeLang)));
+document.querySelector('.cover-link').href='day1/?lang='+activeLang;
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{const el=document.getElementById(btn.dataset.copy);const s=document.getElementById('copy-status');try{await navigator.clipboard.writeText(el.textContent);s.textContent=activeLang==='en'?'Copied':'คัดลอกแล้ว'}catch(e){const range=document.createRange();range.selectNodeContents(el);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);s.textContent=activeLang==='en'?'Text selected. Please copy it.':'เลือกข้อความแล้ว กรุณาคัดลอก'}s.classList.add('show');setTimeout(()=>s.classList.remove('show'),1700)}));
+</script></body></html>
