@@ -178,7 +178,7 @@
   .back-link { color:#c9d6eb; text-decoration:underline; text-underline-offset:3px; }
   @media(max-width:400px){ .hero{padding:36px 16px 28px} .grid{padding:24px 16px} }
   @media(prefers-reduced-motion:reduce){.card,.btn{transition:none}}
-</style>
+.cover-link{display:block}.cover-link[hidden]{display:none}.cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.ready .card-title{padding-right:0}.ready .card-header{padding:20px}.photo-credit{padding:0 20px 16px;font-size:11px;color:#9ca3af}.photo-credit a{color:#bcd2ec}.grid{align-items:start}.card .btn{min-height:44px;text-align:center}.card-date{line-height:1.5}.day-badge{font-size:12px}</style>
 </head>
 <body>
 <header class="hero">
@@ -186,12 +186,15 @@
   <p>December 2026 · Family Trip</p>
 </header>
 <main>
-  <p class="intro">กำลังเตรียมแผนการเดินทางรายวัน ทั้งภาษาไทยและภาษาอังกฤษ<br><span lang="en">Daily travel guides in Thai and English are coming soon.</span></p>
+  <p class="intro">แผนเที่ยวและเวลาเดินทางรายวัน</p>
   <section class="grid" aria-label="Destinations" id="cards">
-    <article class="card">
-      <div class="color-bar" style="background:#d5ab67"></div>
-      <div class="card-header"><h2 class="card-title">Macau</h2><p class="card-date">มาเก๊า · 澳門</p><span class="card-emoji" aria-hidden="true">🏛️</span></div>
-    </article>
+    <article class="card ready">
+  <div class="color-bar" style="background:#d5ab67"></div>
+  <a href="day1/" class="cover-link" aria-label="Day 1 – Bangkok to Macau"><img class="cover" src="https://newsroom.hyatt.com/file.php/183902/Andaz%2BFacade.jpg?thumbnail=modal" alt="Andaz Macau hotel entrance" loading="lazy" onerror="this.closest('.cover-link').hidden=true"></a>
+  <div class="card-header"><div class="day-badge">DAY 1 · 20 DEC</div><h2 class="card-title">Bangkok → Macau</h2><p class="card-date">Air Macau NX935 · Andaz Macau · Galaxy Promenade · Lady Dior House</p></div>
+  <div class="card-divider"></div><div class="card-links"><a class="btn btn-th" href="day1/">เปิดแผน Day 1 →</a></div>
+  <p class="photo-credit">Photo: <a href="https://newsroom.hyatt.com/news-releases?item=124416" target="_blank" rel="noopener noreferrer">Hyatt</a></p>
+</article>
     <article class="card">
       <div class="color-bar" style="background:#71aa91"></div>
       <div class="card-header"><h2 class="card-title">Zhuhai</h2><p class="card-date">จูไห่ · 珠海</p><span class="card-emoji" aria-hidden="true">🌊</span></div>
